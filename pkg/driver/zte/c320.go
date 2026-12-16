@@ -7,7 +7,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/gas-gatrapurna/fiberdoctor/pkg/driver"
+	"github.com/airing-labs/fiberdoctor/pkg/driver"
 )
 
 func init() {

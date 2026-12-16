@@ -23,9 +23,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/gas-gatrapurna/fiberdoctor/pkg/driver"
-	_ "github.com/gas-gatrapurna/fiberdoctor/pkg/driver/cdata" // mendaftarkan factory cdata_*
-	_ "github.com/gas-gatrapurna/fiberdoctor/pkg/driver/zte"   // mendaftarkan factory zte_*
+	"github.com/airing-labs/fiberdoctor/pkg/driver"
+	_ "github.com/airing-labs/fiberdoctor/pkg/driver/cdata" // mendaftarkan factory cdata_*
+	_ "github.com/airing-labs/fiberdoctor/pkg/driver/zte"   // mendaftarkan factory zte_*
 )
 
 // allowedPrefix adalah satu-satunya bentuk perintah yang boleh dieksekusi.

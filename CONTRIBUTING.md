@@ -5,7 +5,7 @@ Thanks for taking the time to contribute.
 ## Quick start
 
 ```bash
-git clone https://github.com/gas-gatrapurna/fiberdoctor.git
+git clone https://github.com/airing-labs/fiberdoctor.git
 cd fiberdoctor
 go build ./...
 go test ./...

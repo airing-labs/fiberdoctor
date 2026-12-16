@@ -6,7 +6,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/gas-gatrapurna/fiberdoctor/pkg/driver"
+	"github.com/airing-labs/fiberdoctor/pkg/driver"
 )
 
 // staticCommands adalah perintah read-only tetap untuk golden dump C-Data.

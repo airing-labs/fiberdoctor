@@ -4,7 +4,7 @@ import (
 	"context"
 	"regexp"
 
-	"github.com/gas-gatrapurna/fiberdoctor/pkg/driver/cli"
+	"github.com/airing-labs/fiberdoctor/pkg/driver/cli"
 )
 
 // ztePromptRe mengenali baris prompt CLI OLT ZTE (mis. "OLT-SYNTH-A#").

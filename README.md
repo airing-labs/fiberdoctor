@@ -3,7 +3,7 @@
 > **FTTH OLT diagnostics toolkit** - vendor-neutral parsers, optical triage and GIS
 > helpers for GPON access networks. Go, standard library only, zero dependencies.
 
-[![CI](https://github.com/gas-gatrapurna/fiberdoctor/actions/workflows/ci.yml/badge.svg)](https://github.com/gas-gatrapurna/fiberdoctor/actions/workflows/ci.yml)
+[![CI](https://github.com/airing-labs/fiberdoctor/actions/workflows/ci.yml/badge.svg)](https://github.com/airing-labs/fiberdoctor/actions/workflows/ci.yml)
 [![Go](https://img.shields.io/badge/go-1.23%2B-blue.svg)](https://go.dev/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
@@ -60,7 +60,7 @@ gets right that naive scrapers do not:
 ## Build and test
 
 ```bash
-git clone https://github.com/gas-gatrapurna/fiberdoctor.git
+git clone https://github.com/airing-labs/fiberdoctor.git
 cd fiberdoctor
 go build ./...
 go test ./...
@@ -147,7 +147,7 @@ fiberdoctor/
 │   └── gis/                    # haversine, nearest ODP
 ├── testdata/                   # synthetic fixtures (no real data)
 ├── docs/ARCHITECTURE.md
-└── go.mod                      # module github.com/gas-gatrapurna/fiberdoctor
+└── go.mod                      # module github.com/airing-labs/fiberdoctor
 ```
 
 ---
@@ -184,9 +184,9 @@ OLT olt-synth-a (ZTE C320) — 184 ONUs scanned
 
 | Repository | Description |
 |---|---|
-| **[G-A-S-UNIVERSE/airing-go](https://github.com/G-A-S-UNIVERSE/airing-go)** | Go-native 4-layer ISP automation engine (Zabbix · LibreNMS · Akvorado · OLT) |
-| **[G-A-S-UNIVERSE/airing](https://github.com/G-A-S-UNIVERSE/airing)** | Python FastAPI OLT orchestration reference API |
-| **[gas-gatrapurna/fiber-route-kml](https://github.com/gas-gatrapurna/fiber-route-kml)** | FTTx optical route KML/KMZ generator with 1310/1550 nm link budget |
+| **[airing-labs/airing-go](https://github.com/airing-labs/airing-go)** | Go-native 4-layer ISP automation engine (Zabbix · LibreNMS · Akvorado · OLT) |
+| **[airing-labs/airing](https://github.com/airing-labs/airing)** | Python FastAPI OLT orchestration reference API |
+| **[airing-labs/fiber-route-kml](https://github.com/airing-labs/fiber-route-kml)** | FTTx optical route KML/KMZ generator with 1310/1550 nm link budget |
 
 ---
 

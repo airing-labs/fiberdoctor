@@ -18,9 +18,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/gas-gatrapurna/fiberdoctor/pkg/driver"
-	_ "github.com/gas-gatrapurna/fiberdoctor/pkg/driver/zte"
-	"github.com/gas-gatrapurna/fiberdoctor/pkg/triage"
+	"github.com/airing-labs/fiberdoctor/pkg/driver"
+	_ "github.com/airing-labs/fiberdoctor/pkg/driver/zte"
+	"github.com/airing-labs/fiberdoctor/pkg/triage"
 )
 
 var (
